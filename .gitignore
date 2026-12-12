@@ -1,0 +1,13 @@
+# Byte-compiled / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.ipynb_checkpoints/
+
+# Local secrets & IDE files
+.env
+.vscode/
+.idea/
