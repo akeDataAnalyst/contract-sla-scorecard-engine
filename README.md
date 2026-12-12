@@ -1,5 +1,5 @@
 # **Contract Service-Level Scorecard Engine**
-[![Live Demo](https://img.shields.io/badge/Streamlit-Live%20Demo-brightgreen)]()
+[![Live Demo](https://img.shields.io/badge/Streamlit-Live%20Demo-brightgreen)](https://contract-sla-scorecard-engine-m74gtjxnyso2iykribokoz.streamlit.app/)
 
 ---
 
