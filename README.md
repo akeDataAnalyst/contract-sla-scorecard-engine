@@ -1,7 +1,7 @@
 # **Contract Service-Level Scorecard Engine**
 ---
 
-An automated, SQL-first service-level reporting and supply chain governance engine built with Python, DuckDB, and Streamlit. Designed for aerospace MRO and aftermarket parts distribution, it reconciles 24 months of raw order, shipment, receipt, and disruption event records (`150,000` order lines) against customer-specific contractual SLA terms—applying part-class grace days and exclusion rules—to produce auditable monthly scorecards, supplier risk rankings, pivot-ready Excel workbooks, and one-page executive narratives.
+An automated, SQL-first service-level reporting and supply chain governance engine built with Python, DuckDB, and Streamlit. Designed for aerospace MRO and aftermarket parts distribution, it reconciles 24 months of raw order, shipment, receipt, and disruption event records (`150,000` order lines) against customer-specific contractual SLA terms - applying part-class grace days and exclusion rules-to produce auditable monthly scorecards, supplier risk rankings, pivot-ready Excel workbooks, and one-page executive narratives.
 
 ---
 
